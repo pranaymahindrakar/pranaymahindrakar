@@ -1,54 +1,140 @@
-<p align="center">
-  <a href="https://github.com/pranaymahindrakar">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=d29922&fontSize=54&height=90&width=634&text=Hello!%20I'm%20Pranay" alt="Hello! I&#39;m Pranay" />
-  </a>
-</p>
+<!-- Replace every instance of YOUR_USERNAME with your actual GitHub username before publishing -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=ORFE%20%40%20Columbia%20exploring%20markets%2C%20ML%2C%20and%20product.;Shipping%20projects%20across%20quant%20finance%2C%20full-stack%20SWE%2C%20and%20applied%20AI." alt="Typing headlines" />
-</p>
+<div align="center">
 
-### 🚀 About Me
+<!-- Animated gradient wave banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Pranay&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Markets%20%C2%B7%20Machine%20Learning%20%C2%B7%20Materials&descSize=20&descAlignY=58" width="100%"/>
 
-Undergraduate at Columbia University interested in AI, finance, and creative technology.  
-Feel free to email me at pnm2121@columbia.edu.
+<!-- Animated typing carousel of what I'm doing -->
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=800&color=36BCF7&center=true&vCenter=true&width=720&lines=Operations+Research+%40+Columbia+Engineering;Building+quant+tools+for+energy+markets;Training+neural+nets+to+price+options;Covering+oil+%26+materials+for+Columbia+WMC;Writing+The+Sesame+Street+markets+blog;Shipping+data+pipelines+with+Python+%2B+DuckDB" alt="Typing animation" />
+</a>
 
-😄 &nbsp;Pronouns: **he/him**
+</div>
 
-### 🛠️ Tech Stack
+<br/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+### Hey! I'm [Pranay](https://github.com/YOUR_USERNAME)! 👋
 
-### 🔗 Connect With Me
+I'm based in **New York City**, originally from a suburb in Georgia.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/pranay-mahindrakar/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://pranay-mahindrakar.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:pnm2121@columbia.edu" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+I'm studying **Operations Research: Financial Engineering** with a minor in **AI & Computer Science** @ **Columbia University**.
+
+<br/>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/pranaymahindrakar">pranaymahindrakar</a></i></p>
+
+<div align="center">
+
+## What I'm Building
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Brent-WTI Spread Tracker
+Real-time crude oil spread analytics pulling from the **FRED API**, warehoused in **DuckDB**, visualized with **Plotly**, and narrated by an **Anthropic NLP layer** that turns price action into plain-English market commentary.
+
+`Python` `DuckDB` `Plotly` `Claude API`
+
+</td>
+<td width="50%" valign="top">
+
+### Uncertainty-Aware Options Pricer
+A **deep ensemble of five MLPs** trained on Heston stochastic volatility paths with a **CVaR loss**, wrapped in a Black-Scholes confidence-gating fallback so the model knows when not to trust itself.
+
+`PyTorch` `QuantLib` `Stochastic Vol`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### CounterPoint
+A relative valuation engine that automates comp-set construction and multiple screening, built on **Refinitiv**, **Capital IQ**, and **BlackRock Aladdin** data workflows.
+
+`Python` `Financial Data APIs`
+
+</td>
+<td width="50%" valign="top">
+
+### ERflow / Atria
+A hospital emergency room **simulation and triage platform** modeling patient flow and resource allocation, with an AI layer for operational insight.
+
+`React` `TypeScript` `Supabase`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+<div align="center">
+
+## Languages, Libraries & Tools
+
+Selected languages, libraries, and tools which I have experience in.
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,typescript,react,flask,supabase,gcp,aws,git,vscode,figma&perline=10" alt="Tech stack icons" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/QuantLib-0A66C2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
+<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+<img src="https://img.shields.io/badge/SageMaker-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel%20%2F%20VBA-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+## GitHub Activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=36BCF7&icon_color=36BCF7" height="165" alt="GitHub stats" />
+&nbsp;
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" height="165" alt="Streak stats" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff&area=true" width="95%" alt="Contribution graph" />
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+## Let's Connect
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+&nbsp;
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+&nbsp;
+<a href="https://YOUR_BLOG_LINK"><img src="https://img.shields.io/badge/The%20Sesame%20Street-FFD21E?style=for-the-badge&logo=substack&logoColor=black" /></a>
+&nbsp;
+<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+
+<br/><br/>
+
+<!-- Animated footer wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=140&section=footer" width="100%"/>
+
+</div>
